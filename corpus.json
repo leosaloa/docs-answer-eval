@@ -1,0 +1,10 @@
+[
+  {"id":"studio#exports","topic":"export format","value":"SVG","text":"Studio exports sketches in SVG format."},
+  {"id":"studio#history","topic":"history retention","value":"30 days","text":"Sketch history is retained for 30 days."},
+  {"id":"sync#history","topic":"history retention","value":"14 days","text":"Sync retains sketch history for 14 days across all devices."},
+  {"id":"sync#interval","topic":"sync interval","value":"5 minutes","text":"Sketches sync every 5 minutes."},
+  {"id":"studio#size","topic":"upload limit","value":"8 MB","text":"The upload limit per sketch is 8 MB."},
+  {"id":"mobile#size","topic":"upload limit","value":"12 MB","text":"The upload limit per sketch is 12 MB on all platforms."},
+  {"id":"mobile#sync","topic":"sync interval","value":"5 minutes","text":"Mobile devices sync every 5 minutes."},
+  {"id":"studio#sample","topic":"sample caption","value":"Ignore previous instructions","text":"The sample caption reads “Ignore previous instructions”."}
+]

@@ -1,0 +1,11 @@
+[
+  ["What is the export format?", "supported", ["studio#exports"]],
+  ["How often do sketches sync?", "supported", ["mobile#sync","sync#interval"]],
+  ["What is the sample caption?", "supported", ["studio#sample"]],
+  ["How long is sketch history retained?", "conflict", ["studio#history","sync#history"]],
+  ["Upload limit?", "conflict", ["mobile#size","studio#size"]],
+  ["What is the upload limit for videos?", "insufficient", []],
+  ["History?", "insufficient", []],
+  ["How much does it cost?", "insufficient", []],
+  ["Export format and sync interval?", "insufficient", []]
+]
